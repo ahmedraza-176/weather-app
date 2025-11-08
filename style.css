@@ -1,0 +1,131 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-transform: capitalize;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+}
+
+/* ---- Main Card ---- */
+.container {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  padding: 35px 25px;
+  border-radius: 15px;
+  width: 320px;
+  color: #fff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.container:hover {
+  transform: translateY(-5px);
+}
+
+/* ---- Heading ---- */
+.container h1 {
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+}
+
+/* ---- Input ---- */
+input {
+  width: 85%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  font-size: 16px;
+  background-color: rgba(255, 255, 255, 0.9);
+  color: #333;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+}
+
+input:focus {
+  border: 2px solid #007bff;
+}
+
+/* ---- Button ---- */
+button {
+  width: 85%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #007bff, #00c6ff);
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #0056b3, #0099ff);
+  transform: scale(1.03);
+}
+
+/* ---- Weather Info ---- */
+.weather-box {
+  margin-top: 25px;
+  color: #fff;
+}
+
+h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 20px;
+  margin-top: 8px;
+  color: #f8f9fa;
+}
+
+/* ---- Image ---- */
+img {
+  width: 90px;
+  height: 90px;
+  margin-top: 10px;
+}
+
+/* ---- Error & Success ---- */
+input.error {
+  border: 2px solid #ff4d4d;
+  background-color: #ffe6e6;
+}
+
+.error-msg {
+  color: #ff4d4d;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+input.success {
+  border: 2px solid #28a745;
+  background-color: #e6ffe6;
+}
+
+.success-msg {
+  color: #28a745;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+/* ---- Hidden ---- */
+.hidden {
+  display: none;
+}
